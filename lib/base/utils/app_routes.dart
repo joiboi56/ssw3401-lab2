@@ -1,6 +1,7 @@
+/// Route names in one place, so we never mistype them.
 class AppRoutes {
-  static const allTickets = '/all_tickets';
-  static const ticketView = '/ticket_view';
   static const allMasjids = '/all_masjids';
   static const masjidDetail = '/masjid_detail';
+  static const visits = '/visits';
+  static const visitPass = '/visit_pass';
 }
